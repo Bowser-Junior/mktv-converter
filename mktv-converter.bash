@@ -17,6 +17,6 @@ read INFILE_FROM # Ugh, fine! It should end with video extensions, duh! Hehe, no
 mv $INFILE_FROM convert
 # Ha! Only MP4 files are allowed, nyah-ha! Other files?
 # Coming soonnn, so don't you dare cry about it, hehe!
-ffmpeg -ac aac -vc mp4 -f mp4 -i convert -ac aac -vc mp4 -bsf:v noise=836 -f mp4 $INFILE_FROM.mktv
+ffmpeg -acodec aac -vcodec mp4 -f mp4 -i convert -acodec aac -vcodec mp4 -bsf:v noise=836 -f mp4 $INFILE_FROM.mktv
 # Ugh, videos are totally messed up while encoding! Gah, what a disaster, I'm so mad about it!
 # Hehehe! Why'd I put so many comments in the code? Cuz that's how it does! Ha-ha, duh!
